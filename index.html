@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAREXX STORE - Top Up Diamond Mobile Legends Terpercaya</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Orbitron (Gaming Headers) & Plus Jakarta Sans (Clean UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        gaming: ['"Orbitron"', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#060814',
+                        cardBg: 'rgba(17, 24, 39, 0.65)',
+                        neonBlue: '#00F0FF',
+                        neonPurple: '#9D4EDD',
+                        neonGold: '#FFD700',
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 3s infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-18px) rotate(3deg)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 15px rgba(0, 240, 255, 0.4), 0 0 30px rgba(157, 78, 221, 0.2)' },
+                            '50%': { boxShadow: '0 0 25px rgba(0, 240, 255, 0.8), 0 0 45px rgba(157, 78, 221, 0.5)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar & Base Styles */
+        body {
+            background-color: #060814;
+            color: #F3F4F6;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #060814;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #00F0FF, #9D4EDD);
+            border-radius: 10px;
+        }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(23, 32, 53, 0.8) 0%, rgba(11, 15, 29, 0.9) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 240, 255, 0.15);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: #00F0FF;
+            box-shadow: 0 10px 25px -5px rgba(0, 240, 255, 0.25), 0 0 15px rgba(157, 78, 221, 0.2);
+        }
+
+        /* Active Selection States */
+        .diamond-card.selected {
+            border: 2px solid #00F0FF;
+            background: linear-gradient(145deg, rgba(0, 240, 255, 0.18) 0%, rgba(157, 78, 221, 0.22) 100%);
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.35);
+            transform: scale(1.02);
+        }
+
+        .payment-card.selected {
+            border: 2px solid #FFD700;
+            background: linear-gradient(145deg, rgba(255, 215, 0, 0.15) 0%, rgba(157, 78, 221, 0.15) 100%);
+            box-shadow: 0 0 18px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Neon Text & Buttons */
+        .text-gradient {
+            background: linear-gradient(90deg, #00F0FF 0%, #C77DFF 50%, #FFD700 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-neon {
+            background: linear-gradient(90deg, #00D2FF 0%, #9D4EDD 100%);
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn-neon::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(90deg, #9D4EDD 0%, #00D2FF 100%);
+            opacity: 0;
+            z-index: -1;
+            transition: opacity 0.3s ease;
+        }
+
+        .btn-neon:hover::before {
+            opacity: 1;
+        }
+
+        .btn-neon:hover {
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+            transform: translateY(-2px);
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.7s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Particle Canvas */
+        #particleCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Custom Loader Spinner */
+        .loader-ring {
+            border: 4px solid rgba(0, 240, 255, 0.1);
+            border-left-color: #00F0FF;
+            border-top-color: #9D4EDD;
+            border-radius: 50%;
+            width: 48px;
+            height: 48px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-neonBlue selection:text-darkBg">
+
+    <!-- Animated Background Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Ambient Neon Glow Orbs -->
+    <div class="fixed top-[-10%] left-[-10%] w-[40vw] h-[40vw] rounded-full bg-purple-700/20 blur-[120px] pointer-events-none -z-10"></div>
+    <div class="fixed bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] rounded-full bg-cyan-500/15 blur-[120px] pointer-events-none -z-10"></div>
+
+    <!-- Custom Toast Notification Container -->
+    <div id="toastContainer" class="fixed top-20 right-4 z-50 flex flex-col gap-3 max-w-xs w-full pointer-events-none"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="fixed top-0 w-full z-40 glass border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-gem text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-gaming font-black text-xl sm:text-2xl tracking-wider text-white">PAREXX <span class="text-neonBlue">STORE</span></span>
+                        <span class="block text-[10px] text-gray-400 tracking-widest uppercase -mt-1">Official Gaming Top Up</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-semibold text-gray-300 hover:text-neonBlue transition">Home</a>
+                    <a href="#topup" class="text-sm font-semibold text-gray-300 hover:text-neonBlue transition">Top Up</a>
+                    <a href="#pricelist" class="text-sm font-semibold text-gray-300 hover:text-neonBlue transition">Daftar Harga</a>
+                    <a href="#cek-pesanan" class="text-sm font-semibold text-gray-300 hover:text-neonBlue transition">Cek Pesanan</a>
+                    <a href="#kontak" class="text-sm font-semibold text-gray-300 hover:text-neonBlue transition">Kontak</a>
+                </nav>
+
+                <!-- Cart & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <!-- Cart Drawer Trigger -->
+                    <button onclick="toggleCartDrawer()" class="relative p-2.5 rounded-xl bg-slate-800/80 border border-cyan-500/30 text-neonBlue hover:bg-cyan-500/20 transition" aria-label="Keranjang Belanja">
+                        <i class="fa-solid fa-cart-shopping text-lg"></i>
+                        <span id="cartBadge" class="absolute -top-1.5 -right-1.5 bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-extrabold text-xs w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-slate-800/80 border border-purple-500/30 text-gray-200 hover:text-white">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Nav -->
+        <div id="mobileMenu" class="hidden md:hidden glass border-t border-cyan-500/20 px-4 pt-3 pb-5 space-y-2">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-cyan-500/10 hover:text-neonBlue">Home</a>
+            <a href="#topup" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-cyan-500/10 hover:text-neonBlue">Top Up</a>
+            <a href="#pricelist" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-cyan-500/10 hover:text-neonBlue">Daftar Harga</a>
+            <a href="#cek-pesanan" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-cyan-500/10 hover:text-neonBlue">Cek Pesanan</a>
+            <a href="#kontak" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-cyan-500/10 hover:text-neonBlue">Kontak</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-neonBlue text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-neonBlue animate-ping"></span>
+                        PROSES OTOMATIS & ADMIN FAST RESPON 24 JAM
+                    </div>
+
+                    <h1 class="font-gaming font-black text-3xl sm:text-5xl lg:text-6xl leading-tight tracking-tight text-white">
+                        TOP UP DIAMOND <br>
+                        <span class="text-gradient">MOBILE LEGENDS</span>
+                    </h1>
+
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Top Up Diamond MLBB Cepat, Aman, Murah, dan Terpercaya. Cukup masukkan User ID & Server ID, pilih nominal diamond, dan selesaikan pembayaran via WhatsApp!
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#topup" class="btn-neon w-full sm:w-auto px-8 py-4 rounded-xl font-gaming font-bold text-white text-sm sm:text-base tracking-wider flex items-center justify-center gap-3 shadow-lg shadow-cyan-500/25">
+                            <i class="fa-solid fa-bolt text-neonGold"></i>
+                            TOP UP SEKARANG
+                        </a>
+                        <a href="#pricelist" class="w-full sm:w-auto px-8 py-4 rounded-xl font-semibold text-gray-200 bg-slate-800/70 hover:bg-slate-800 border border-purple-500/40 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-tags text-purple-400"></i>
+                            Lihat Daftar Harga
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-gaming font-bold text-xl sm:text-2xl text-neonBlue">100%</p>
+                            <p class="text-xs text-gray-400">Legal & Resmi</p>
+                        </div>
+                        <div>
+                            <p class="font-gaming font-bold text-xl sm:text-2xl text-neonGold">1-5 Mnt</p>
+                            <p class="text-xs text-gray-400">Proses Kilat</p>
+                        </div>
+                        <div>
+                            <p class="font-gaming font-bold text-xl sm:text-2xl text-purple-400">24/7</p>
+                            <p class="text-xs text-gray-400">Layanan Aktif</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right 3D Floating Diamond Illustration -->
+                <div class="lg:col-span-5 flex justify-center items-center relative">
+                    <!-- Glowing Aura Behind Diamond -->
+                    <div class="absolute w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-tr from-cyan-500/30 via-purple-600/30 to-amber-400/20 blur-2xl animate-pulse"></div>
+                    
+                    <!-- Rotating Tech Ring -->
+                    <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full border border-dashed border-cyan-400/30 animate-spin-slow"></div>
+
+                    <!-- 3D Styled SVG Diamond Illustration -->
+                    <div class="relative z-10 animate-float drop-shadow-[0_0_35px_rgba(0,240,255,0.6)]">
+                        <svg class="w-60 h-60 sm:w-72 sm:h-72" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="diaTop" x1="120" y1="20" x2="120" y2="90" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#E0F7FA"/>
+                                    <stop offset="100%" stop-color="#00F0FF"/>
+                                </linearGradient>
+                                <linearGradient id="diaLeft" x1="30" y1="90" x2="120" y2="215" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#00B4D8"/>
+                                    <stop offset="100%" stop-color="#7209B7"/>
+                                </linearGradient>
+                                <linearGradient id="diaRight" x1="210" y1="90" x2="120" y2="215" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#48CAE4"/>
+                                    <stop offset="100%" stop-color="#3A0CA3"/>
+                                </linearGradient>
+                                <linearGradient id="diaCenter" x1="120" y1="90" x2="120" y2="215" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#90E0EF"/>
+                                    <stop offset="50%" stop-color="#0096C7"/>
+                                    <stop offset="100%" stop-color="#560BAD"/>
+                                </linearGradient>
+                                <linearGradient id="goldRim" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FFD700"/>
+                                    <stop offset="50%" stop-color="#FFFFFF"/>
+                                    <stop offset="100%" stop-color="#FFA500"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Outer Diamond Facets -->
+                            <polygon points="70,35 170,35 215,90 120,215 25,90" fill="url(#diaCenter)" stroke="url(#goldRim)" stroke-width="3"/>
+                            <!-- Top Crown -->
+                            <polygon points="70,35 170,35 150,90 90,90" fill="url(#diaTop)"/>
+                            <polygon points="70,35 90,90 25,90" fill="#48CAE4" opacity="0.85"/>
+                            <polygon points="170,35 215,90 150,90" fill="#00F0FF" opacity="0.9"/>
+                            <!-- Bottom Pavilion -->
+                            <polygon points="25,90 90,90 120,215" fill="url(#diaLeft)"/>
+                            <polygon points="215,90 150,90 120,215" fill="url(#diaRight)"/>
+                            <polygon points="90,90 150,90 120,215" fill="url(#diaCenter)"/>
+                            <!-- Sparkles -->
+                            <circle cx="55" cy="45" r="4" fill="#FFD700">
+                                <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="190" cy="60" r="3" fill="#FFFFFF">
+                                <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+                            </circle>
+                            <path d="M120 12 L123 22 L133 25 L123 28 L120 38 L117 28 L107 25 L117 22 Z" fill="#FFD700">
+                                <animateTransform attributeName="transform" type="scale" values="0.8;1.2;0.8" dur="2.5s" repeatCount="indefinite" additive="sum"/>
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FORMULIR TOP UP DIAMOND ==================== -->
+    <section id="topup" class="py-16 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-neonBlue font-gaming text-xs sm:text-sm font-bold tracking-widest uppercase">Langkah Mudah Top Up</span>
+                <h2 class="font-gaming font-extrabold text-2xl sm:text-4xl text-white mt-2">FORMULIR TOP UP <span class="text-neonGold">MLBB</span></h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-2">Lengkapi data akun dengan benar untuk menghindari kesalahan pengiriman diamond.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- LEFT COLUMN: Steps 1, 2, 3, 4 -->
+                <div class="lg:col-span-8 space-y-8">
+                    
+                    <!-- STEP 1: Input User ID & Zone ID -->
+                    <div class="glass rounded-2xl p-6 sm:p-8 border border-cyan-500/25 reveal">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 font-gaming font-bold text-white flex items-center justify-center shadow-lg">1</span>
+                                <h3 class="font-gaming font-bold text-lg sm:text-xl text-white">Masukkan Data Akun MLBB</h3>
+                            </div>
+                            <button type="button" onclick="openIdGuideModal()" class="text-xs sm:text-sm text-neonBlue hover:underline flex items-center gap-1.5">
+                                <i class="fa-solid fa-circle-question"></i> Panduan ID
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="userIdInput" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">User ID <span class="text-red-400">*</span></label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-gray-400">
+                                        <i class="fa-solid fa-user-astronaut"></i>
+                                    </span>
+                                    <input type="text" id="userIdInput" inputmode="numeric" placeholder="Contoh: 123456789" oninput="handleAccountInput()"
+                                        class="w-full pl-10 pr-4 py-3.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-gray-500 focus:outline-none focus:border-neonBlue focus:ring-1 focus:ring-neonBlue transition font-medium">
+                                </div>
+                                <p id="userIdError" class="text-red-400 text-xs mt-1.5 hidden"><i class="fa-solid fa-triangle-exclamation mr-1"></i> User ID harus berupa 6-12 digit angka.</p>
+                            </div>
+
+                            <div>
+                                <label for="zoneIdInput" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Zone ID / Server <span class="text-red-400">*</span></label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-gray-400">
+                                        <i class="fa-solid fa-server"></i>
+                                    </span>
+                                    <input type="text" id="zoneIdInput" inputmode="numeric" placeholder="Contoh: 2580" oninput="handleAccountInput()"
+                                        class="w-full pl-10 pr-4 py-3.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-gray-500 focus:outline-none focus:border-neonBlue focus:ring-1 focus:ring-neonBlue transition font-medium">
+                                </div>
+                                <p id="zoneIdError" class="text-red-400 text-xs mt-1.5 hidden"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Zone ID harus berupa 4-5 digit angka.</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 p-3 rounded-xl bg-cyan-950/40 border border-cyan-500/20 flex items-start gap-3 text-xs text-cyan-200">
+                            <i class="fa-solid fa-circle-info text-neonBlue mt-0.5 text-sm"></i>
+                            <p>Untuk menemukan User ID Anda, klik pada avatar profil di pojok kiri atas layar utama Mobile Legends. Contoh format: <strong>123456789 (2580)</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Pilih Nominal Diamond -->
+                    <div class="glass rounded-2xl p-6 sm:p-8 border border-cyan-500/25 reveal">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                            <div class="flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-600 font-gaming font-bold text-white flex items-center justify-center shadow-lg">2</span>
+                                <h3 class="font-gaming font-bold text-lg sm:text-xl text-white">Pilih Nominal Diamond</h3>
+                            </div>
+
+                            <!-- Fitur Pencarian Nominal Diamond -->
+                            <div class="relative w-full sm:w-64">
+                                <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400">
+                                    <i class="fa-solid fa-magnifying-glass text-xs"></i>
+                                </span>
+                                <input type="text" id="diamondSearchInput" onkeyup="filterDiamonds()" placeholder="Cari jumlah diamond..."
+                                    class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-gray-500 focus:outline-none focus:border-neonBlue transition">
+                            </div>
+                        </div>
+
+                        <!-- Grid Nominal Diamond (Di-render via JS) -->
+                        <div id="diamondGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5 sm:gap-4">
+                            <!-- Cards injected dynamically -->
+                        </div>
+                        <div id="noDiamondFound" class="hidden text-center py-8 text-gray-400">
+                            <i class="fa-solid fa-box-open text-3xl mb-2 text-gray-600"></i>
+                            <p class="text-sm">Nominal diamond yang dicari tidak ditemukan.</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Pilih Metode Pembayaran -->
+                    <div class="glass rounded-2xl p-6 sm:p-8 border border-cyan-500/25 reveal">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="w-9 h-9 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 font-gaming font-bold text-slate-950 flex items-center justify-center shadow-lg">3</span>
+                            <h3 class="font-gaming font-bold text-lg sm:text-xl text-white">Pilih Metode Pembayaran</h3>
+                        </div>
+
+                        <div id="paymentGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3.5 sm:gap-4">
+                            <!-- Payment methods injected dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: Nomor WhatsApp Pembeli -->
+                    <div class="glass rounded-2xl p-6 sm:p-8 border border-cyan-500/25 reveal">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="w-9 h-9 rounded-xl bg-gradient-to-r from-emerald-400 to-teal-600 font-gaming font-bold text-slate-950 flex items-center justify-center shadow-lg">4</span>
+                            <h3 class="font-gaming font-bold text-lg sm:text-xl text-white">Kontak WhatsApp Pembeli</h3>
+                        </div>
+
+                        <div>
+                            <label for="buyerWaInput" class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Nomor WhatsApp Aktif <span class="text-red-400">*</span></label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-emerald-400">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                </span>
+                                <input type="tel" id="buyerWaInput" inputmode="tel" placeholder="Contoh: 081234567890" oninput="updateOrderSummary()"
+                                    class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-gray-500 focus:outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400 transition font-medium">
+                            </div>
+                            <p class="text-xs text-gray-400 mt-2">Nomor ini akan dicantumkan pada rincian pesanan untuk konfirmasi status transaksi.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN: Sticky Ringkasan Pesanan & Checkout -->
+                <div class="lg:col-span-4 lg:sticky lg:top-24 space-y-6 reveal">
+                    <div class="glass rounded-2xl p-6 border border-purple-500/30 shadow-2xl">
+                        <div class="flex items-center justify-between pb-4 border-b border-slate-700/80">
+                            <h3 class="font-gaming font-bold text-lg text-white flex items-center gap-2">
+                                <i class="fa-solid fa-receipt text-neonGold"></i>
+                                Ringkasan Pesanan
+                            </h3>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-purple-500/20 text-purple-300 font-semibold">MLBB</span>
+                        </div>
+
+                        <!-- Order Details List -->
+                        <div class="py-5 space-y-3.5 text-sm">
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-400">User ID (Server)</span>
+                                <span id="summaryAccount" class="font-semibold text-white">Belum diisi</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-400">Item Dipilih</span>
+                                <span id="summaryItem" class="font-semibold text-neonBlue text-right">Belum dipilih</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-400">Metode Bayar</span>
+                                <span id="summaryPayment" class="font-semibold text-neonGold">Belum dipilih</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-400">No. WhatsApp</span>
+                                <span id="summaryWa" class="font-semibold text-gray-200">-</span>
+                            </div>
+                        </div>
+
+                        <!-- Total Payment Box -->
+                        <div class="p-4 rounded-xl bg-slate-900/90 border border-cyan-500/20 mb-5">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Total Pembayaran</span>
+                                <span id="summaryTotal" class="font-gaming font-black text-xl sm:text-2xl text-neonGold">Rp 0</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="space-y-3">
+                            <button type="button" onclick="initiateCheckout()" class="btn-neon w-full py-4 px-5 rounded-xl font-gaming font-bold text-white text-sm tracking-wider flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                CHECKOUT SEKARANG
+                            </button>
+
+                            <button type="button" onclick="addSelectedToCart()" class="w-full py-3 px-4 rounded-xl font-semibold text-sm text-cyan-300 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Tambah ke Keranjang
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Mini Promo Banner -->
+                    <div class="glass rounded-2xl p-5 border border-amber-400/20 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/15 text-neonGold flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-white">Transaksi Aman & Terverifikasi</h4>
+                            <p class="text-xs text-gray-400 mt-0.5">Diamond diproses setelah pembayaran dikonfirmasi oleh admin resmi PAREXX STORE.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DAFTAR HARGA (PRICE LIST CARDS) ==================== -->
+    <section id="pricelist" class="py-16 bg-slate-950/50 border-y border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-purple-400 font-gaming text-xs sm:text-sm font-bold tracking-widest uppercase">Katalog Lengkap</span>
+                <h2 class="font-gaming font-extrabold text-2xl sm:text-4xl text-white mt-2">DAFTAR HARGA <span class="text-neonBlue">DIAMOND</span></h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-2">Pilih paket diamond favoritmu dan langsung menuju formulir pembelian.</p>
+            </div>
+
+            <!-- Price List Cards Grid -->
+            <div id="priceListGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 reveal">
+                <!-- Price cards injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CEK PESANAN / RIWAYAT TRANSAKSI LOKAL ==================== -->
+    <section id="cek-pesanan" class="py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="glass rounded-2xl p-6 sm:p-10 border border-cyan-500/25">
+                <div class="text-center mb-8">
+                    <span class="text-neonGold font-gaming text-xs font-bold tracking-widest uppercase">Lacak Transaksi</span>
+                    <h2 class="font-gaming font-extrabold text-2xl sm:text-3xl text-white mt-1">CEK RIWAYAT PESANAN</h2>
+                    <p class="text-gray-400 text-sm mt-2">Masukkan Kode Invoice yang Anda buat sebelumnya untuk melihat rincian pesanan atau menghubungi admin kembali.</p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto">
+                    <input type="text" id="invoiceSearchInput" placeholder="Masukkan Kode Invoice (Contoh: PRX-84920)"
+                        class="flex-1 px-4 py-3.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-gray-500 focus:outline-none focus:border-neonBlue uppercase font-mono">
+                    <button onclick="checkInvoiceOrder()" class="btn-neon px-6 py-3.5 rounded-xl font-gaming font-bold text-sm text-white flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-search"></i> CEK STATUS
+                    </button>
+                </div>
+
+                <!-- Result Container -->
+                <div id="invoiceResultBox" class="hidden mt-6 p-5 rounded-xl bg-slate-900/90 border border-cyan-500/30">
+                    <!-- Dynamic invoice details -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONI PELANGGAN ==================== -->
+    <section class="py-16 bg-slate-950/40 border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-neonBlue font-gaming text-xs sm:text-sm font-bold tracking-widest uppercase">Apa Kata Gamers?</span>
+                <h2 class="font-gaming font-extrabold text-2xl sm:text-4xl text-white mt-2">TESTIMONI <span class="text-neonGold">PELANGGAN</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                <!-- Testi 1 -->
+                <div class="glass-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex text-neonGold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full font-semibold">Terverifikasi</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">"Gila cepet banget! Baru kirim bukti transfer QRIS di WhatsApp admin, kurang dari 3 menit diamond langsung masuk ke akun MLBB saya. Recommended PAREXX STORE!"</p>
+                    <div class="flex items-center gap-3 pt-2 border-t border-slate-800">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-cyan-500 to-purple-600 flex items-center justify-center font-bold text-white">RZ</div>
+                        <div>
+                            <h4 class="font-bold text-sm text-white">Rizky Pratama</h4>
+                            <p class="text-xs text-gray-400">Pembelian 568 Diamond</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="glass-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex text-neonGold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full font-semibold">Terverifikasi</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">"Harga bersahabat banget buat pelajar. Tampilan websitenya keren, gampang dipake di HP Android, dan adminnya ramah banget pas ditanya-tanya."</p>
+                    <div class="flex items-center gap-3 pt-2 border-t border-slate-800">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-amber-400 to-orange-600 flex items-center justify-center font-bold text-slate-950">AD</div>
+                        <div>
+                            <h4 class="font-bold text-sm text-white">Alya Damayanti</h4>
+                            <p class="text-xs text-gray-400">Pembelian 170 Diamond</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="glass-card rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex text-neonGold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full font-semibold">Terverifikasi</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">"Langganan top up buat event skin collector di PAREXX STORE. Udah order 2010 diamond berkali-kali selalu aman 100% legal tanpa minus."</p>
+                    <div class="flex items-center gap-3 pt-2 border-t border-slate-800">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-purple-500 to-pink-600 flex items-center justify-center font-bold text-white">DF</div>
+                        <div>
+                            <h4 class="font-bold text-sm text-white">Dimas Firmansyah</h4>
+                            <p class="text-xs text-gray-400">Pembelian 2010 Diamond</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ (PERTANYAAN YANG SERING DIAJUKAN) ==================== -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center mb-10">
+                <span class="text-purple-400 font-gaming text-xs font-bold tracking-widest uppercase">Pusat Bantuan</span>
+                <h2 class="font-gaming font-extrabold text-2xl sm:text-3xl text-white mt-1">PERTANYAAN UMUM (FAQ)</h2>
+            </div>
+
+            <div class="space-y-4" id="faqContainer">
+                <!-- FAQ Item 1 -->
+                <div class="glass rounded-xl border border-slate-800 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-white hover:text-neonBlue transition">
+                        <span>Bagaimana cara top up diamond MLBB di PAREXX STORE?</span>
+                        <i class="fa-solid fa-chevron-down text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-sm text-gray-400 hidden">
+                        Masukkan User ID dan Zone ID akun Mobile Legends Anda, pilih jumlah diamond yang diinginkan, pilih metode pembayaran (DANA, GoPay, OVO, ShopeePay, QRIS, atau Transfer Bank), isi nomor WhatsApp aktif, lalu klik tombol Checkout untuk mengirim format pesanan ke WhatsApp Admin.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="glass rounded-xl border border-slate-800 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-white hover:text-neonBlue transition">
+                        <span>Berapa lama diamond masuk ke akun saya?</span>
+                        <i class="fa-solid fa-chevron-down text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-sm text-gray-400 hidden">
+                        Setelah Anda melakukan pembayaran dan mengirimkan bukti transfer kepada admin di WhatsApp, pesanan Anda akan segera diverifikasi dan diamond dikirim dalam waktu 1 hingga 5 menit (kecuali saat server sedang maintenance).
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="glass rounded-xl border border-slate-800 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-white hover:text-neonBlue transition">
+                        <span>Apakah diamond yang dijual 100% legal dan aman?</span>
+                        <i class="fa-solid fa-chevron-down text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-sm text-gray-400 hidden">
+                        Ya! Seluruh produk diamond di PAREXX STORE berasal dari jalur distributor resmi (100% legal), sehingga aman dari risiko banned maupun minus diamond.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="glass rounded-xl border border-slate-800 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-white hover:text-neonBlue transition">
+                        <span>Bagaimana jika saya salah memasukkan User ID atau Zone ID?</span>
+                        <i class="fa-solid fa-chevron-down text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-sm text-gray-400 hidden">
+                        Mohon pastikan User ID dan Zone ID diperiksa kembali pada pop-up konfirmasi sebelum menekan tombol lanjut ke WhatsApp. Kesalahan input ID oleh pembeli di luar tanggung jawab kami apabila diamond telah terkirim ke akun tujuan.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="kontak" class="bg-slate-950 border-t border-cyan-500/20 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-10 border-b border-slate-800">
+                <!-- Brand Info -->
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center">
+                            <i class="fa-solid fa-gem text-white"></i>
+                        </div>
+                        <span class="font-gaming font-black text-xl text-white">PAREXX <span class="text-neonBlue">STORE</span></span>
+                    </div>
+                    <p class="text-gray-400 text-sm max-w-md leading-relaxed">
+                        Platform top-up Diamond Mobile Legends: Bang Bang terpercaya dengan layanan cepat, harga kompetitif, dan dukungan pelanggan yang siap membantu setiap hari.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://www.instagram.com/rifkayyyy?knvt=ZWN2NmF0eGZtZmZv" target="_blank" rel="noopener noreferrer" aria-label="Instagram PAREXX STORE" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-pink-500 text-gray-300 hover:text-pink-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                        <a href="https://tiktok.com" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-400 text-gray-300 hover:text-cyan-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-tiktok text-lg"></i>
+                        </a>
+                        <button onclick="contactAdminDirect()" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-400 text-gray-300 hover:text-emerald-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-gaming font-bold text-sm text-white uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-neonBlue transition">Beranda</a></li>
+                        <li><a href="#topup" class="hover:text-neonBlue transition">Top Up Diamond</a></li>
+                        <li><a href="#pricelist" class="hover:text-neonBlue transition">Daftar Harga</a></li>
+                        <li><a href="#cek-pesanan" class="hover:text-neonBlue transition">Cek Pesanan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-gaming font-bold text-sm text-white uppercase tracking-wider mb-4">Hubungi Admin</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                            <span id="footerAdminPhone">+62 812-3456-7890</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-neonBlue"></i>
+                            <span>parex431@gmail.com</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-clock text-neonGold"></i>
+                            <span>Buka Setiap Hari (08.00 - 23.59 WIB)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>&copy; 2026 PAREXX STORE. All Rights Reserved.</p>
+                <p>Mobile Legends: Bang Bang is a trademark of Moonton. PAREXX STORE is an independent top-up service.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP ADMIN BUTTON ==================== -->
+    <button onclick="contactAdminDirect()" title="Chat Admin WhatsApp"
+        class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-gradient-to-tr from-emerald-500 to-green-400 text-white shadow-lg shadow-emerald-500/40 flex items-center justify-center text-2xl hover:scale-110 transition-transform animate-bounce">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- ==================== SLIDE-OVER CART DRAWER ==================== -->
+    <div id="cartDrawerOverlay" onclick="toggleCartDrawer()" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+    <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-slate-950 border-l border-cyan-500/30 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-5 border-b border-slate-800 flex items-center justify-between">
+            <h3 class="font-gaming font-bold text-lg text-white flex items-center gap-2">
+                <i class="fa-solid fa-cart-shopping text-neonBlue"></i>
+                Keranjang Belanja
+            </h3>
+            <button onclick="toggleCartDrawer()" class="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-slate-800">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3">
+            <!-- Cart items injected via JS -->
+        </div>
+
+        <div class="p-5 border-t border-slate-800 bg-slate-900/90 space-y-4">
+            <div class="flex justify-between items-center">
+                <span class="text-sm text-gray-400">Total Keranjang</span>
+                <span id="cartTotalDisplay" class="font-gaming font-bold text-xl text-neonGold">Rp 0</span>
+            </div>
+            <button onclick="checkoutFromCart()" class="btn-neon w-full py-3.5 rounded-xl font-gaming font-bold text-sm text-white flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+                CHECKOUT KERANJANG VIA WA
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== MODAL KONFIRMASI PESANAN (SEBELUM KE WHATSAPP) ==================== -->
+    <div id="confirmModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden items-center justify-center p-4">
+        <div class="glass-card rounded-2xl max-w-md w-full p-6 sm:p-7 border border-cyan-400/40 relative animate-[fadeIn_0.25s_ease-out]">
+            <div class="text-center mb-5">
+                <div class="w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-400/40 text-neonBlue flex items-center justify-center text-2xl mx-auto mb-3">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                </div>
+                <h3 class="font-gaming font-bold text-xl text-white">Konfirmasi Pesanan</h3>
+                <p class="text-xs text-gray-400 mt-1">Periksa kembali detail pesanan Anda sebelum dialihkan ke WhatsApp Admin.</p>
+            </div>
+
+            <div class="bg-slate-900/90 rounded-xl p-4 border border-slate-800 space-y-2.5 text-sm mb-5">
+                <div class="flex justify-between">
+                    <span class="text-gray-400">Kode Invoice:</span>
+                    <span id="modalInvoice" class="font-mono font-bold text-neonBlue">PRX-00000</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-400">User ID (Zone):</span>
+                    <span id="modalUserId" class="font-bold text-white">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-400">Item Pembelian:</span>
+                    <span id="modalDiamond" class="font-bold text-cyan-300 text-right">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-400">Metode Pembayaran:</span>
+                    <span id="modalPayment" class="font-bold text-neonGold">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-400">WhatsApp Pembeli:</span>
+                    <span id="modalBuyerWa" class="font-semibold text-gray-200">-</span>
+                </div>
+                <div class="pt-2.5 border-t border-slate-800 flex justify-between items-center">
+                    <span class="font-semibold text-gray-300">Total Tagihan:</span>
+                    <span id="modalTotal" class="font-gaming font-black text-lg text-neonGold">Rp 0</span>
+                </div>
+            </div>
+
+            <div class="p-3 rounded-lg bg-amber-500/10 border border-amber-500/30 text-[11px] text-amber-200 mb-5 flex items-start gap-2">
+                <i class="fa-solid fa-circle-exclamation text-amber-400 mt-0.5"></i>
+                <span>Pesanan akan dibuat dengan status <strong>Menunggu Pembayaran & Verifikasi Admin</strong>. Diamond dikirim setelah pembayaran dikonfirmasi.</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="closeConfirmModal()" class="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-gray-300 font-semibold text-sm transition">
+                    Batal / Edit
+                </button>
+                <button type="button" onclick="processFinalWhatsappCheckout()" class="btn-neon py-3 px-4 rounded-xl font-gaming font-bold text-white text-xs sm:text-sm flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Lanjut WA
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LOADING OVERLAY ==================== -->
+    <div id="loadingOverlay" class="fixed inset-0 bg-slate-950/90 backdrop-blur-md z-50 hidden flex-col items-center justify-center p-4">
+        <div class="loader-ring mb-4"></div>
+        <h4 class="font-gaming font-bold text-lg text-white tracking-wider">MEMBUAT PESANAN...</h4>
+        <p class="text-xs text-gray-400 mt-1">Menyiapkan format invoice otomatis untuk WhatsApp Admin</p>
+    </div>
+
+    <!-- ==================== MODAL PESANAN DIBUAT (MENUNGGU PEMBAYARAN) ==================== -->
+    <div id="successModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden items-center justify-center p-4">
+        <div class="glass-card rounded-2xl max-w-md w-full p-6 sm:p-7 border border-emerald-400/40 text-center">
+            <div class="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-400 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-4 animate-bounce">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <h3 class="font-gaming font-bold text-xl text-white">Pesanan Berhasil Dibuat!</h3>
+            <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                Rincian pesanan dengan kode <span id="createdInvoiceBadge" class="font-mono font-bold text-neonBlue">PRX-XXXX</span> telah disiapkan. Silakan selesaikan pembayaran dan konfirmasi melalui WhatsApp Admin.
+            </p>
+            <div class="mt-4 p-3 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-gray-400">
+                Status Saat Ini: <span class="text-amber-400 font-bold">Menunggu Pembayaran & Verifikasi Admin</span>
+            </div>
+            <div class="mt-6 flex flex-col gap-2.5">
+                <a id="reopenWaLink" href="#" target="_blank" class="btn-neon w-full py-3.5 rounded-xl font-gaming font-bold text-sm text-white flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> BUKA WHATSAPP ADMIN
+                </a>
+                <button onclick="closeSuccessModal()" class="w-full py-2.5 rounded-xl text-xs font-semibold text-gray-400 hover:text-white transition">
+                    Tutup Jendela
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL PANDUAN USER ID ==================== -->
+    <div id="idGuideModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden items-center justify-center p-4">
+        <div class="glass-card rounded-2xl max-w-md w-full p-6 border border-cyan-500/30">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="font-gaming font-bold text-lg text-white">Cara Cek User ID & Zone ID</h3>
+                <button onclick="closeIdGuideModal()" class="text-gray-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <div class="space-y-3 text-sm text-gray-300">
+                <p>1. Buka aplikasi game <strong>Mobile Legends: Bang Bang</strong> di perangkat Anda.</p>
+                <p>2. Ketuk foto <strong>Avatar / Profil</strong> Anda di sudut kiri atas layar lobi.</p>
+                <p>3. Lihat di bagian kanan atas layar profil (di bawah nickname), terdapat deretan angka seperti: <span class="text-neonBlue font-mono font-bold">123456789 (2580)</span>.</p>
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs space-y-1">
+                    <p>• <strong class="text-cyan-400">123456789</strong> adalah <strong>User ID</strong> Anda.</p>
+                    <p>• <strong class="text-amber-400">2580</strong> (angka di dalam kurung) adalah <strong>Zone ID / Server</strong> Anda.</p>
+                </div>
+            </div>
+            <button onclick="closeIdGuideModal()" class="btn-neon w-full mt-5 py-3 rounded-xl font-bold text-sm text-white">Mengerti</button>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        /**
+         * =====================================================================
+         * KONFIGURASI UTAMA PAREXX STORE (MUDAH DIEDIT)
+         * =====================================================================
+         */
+        // Ganti nomor WhatsApp Admin di bawah ini (Gunakan format kode negara 62 tanpa tanda +)
+        const ADMIN_WHATSAPP_NUMBER = "6281373671073";
+        const STORE_NAME = "PAREXX STORE";
+
+        // Daftar Nominal & Harga Diamond (Mudah diedit sesuai kebutuhan)
+        const DIAMOND_CATALOG = [
+            { id: 'dm-5',    diamonds: 5,    bonus: 0,   price: 1500,    badge: '' },
+            { id: 'dm-12',   diamonds: 12,   bonus: 1,   price: 3500,    badge: '' },
+            { id: 'dm-28',   diamonds: 28,   bonus: 3,   price: 8000,    badge: '' },
+            { id: 'dm-59',   diamonds: 59,   bonus: 6,   price: 16000,   badge: 'Hemat' },
+            { id: 'dm-85',   diamonds: 85,   bonus: 8,   price: 23000,   badge: 'Populer' },
+            { id: 'dm-170',  diamonds: 170,  bonus: 17,  price: 45000,   badge: 'Best Seller' },
+            { id: 'dm-296',  diamonds: 296,  bonus: 30,  price: 78000,   badge: '' },
+            { id: 'dm-408',  diamonds: 408,  bonus: 41,  price: 108000,  badge: '' },
+            { id: 'dm-568',  diamonds: 568,  bonus: 57,  price: 149000,  badge: 'Favorit' },
+            { id: 'dm-875',  diamonds: 875,  bonus: 88,  price: 229000,  badge: '' },
+            { id: 'dm-2010', diamonds: 2010, bonus: 201, price: 499000,  badge: 'Sultan' },
+            { id: 'dm-4830', diamonds: 4830, bonus: 483, price: 1190000, badge: 'Mega Pack' }
+        ];
+
+        // Daftar Metode Pembayaran
+        const PAYMENT_METHODS = [
+            { id: 'DANA',         name: 'DANA',          type: 'E-Wallet', icon: 'fa-wallet',          color: 'text-sky-400' },
+            { id: 'GoPay',        name: 'GoPay',         type: 'E-Wallet', icon: 'fa-mobile-screen',   color: 'text-emerald-400' },
+            { id: 'OVO',          name: 'OVO',           type: 'E-Wallet', icon: 'fa-circle-dot',      color: 'text-purple-400' },
+            { id: 'ShopeePay',    name: 'ShopeePay',     type: 'E-Wallet', icon: 'fa-bag-shopping',    color: 'text-orange-400' },
+            { id: 'QRIS',         name: 'QRIS All Pay',  type: 'Instan',   icon: 'fa-qrcode',          color: 'text-cyan-400' },
+            { id: 'Transfer Bank',name: 'Transfer Bank', type: 'BCA/BRI/Mandiri', icon: 'fa-building-columns', color: 'text-amber-400' }
+        ];
+
+        /**
+         * =====================================================================
+         * STATE APLIKASI
+         * =====================================================================
+         */
+        let state = {
+            selectedDiamond: null,
+            selectedPayment: null,
+            cart: [],
+            pendingOrder: null,
+            orderHistory: JSON.parse(localStorage.getItem('parexx_orders') || '[]')
+        };
+
+        // Helper Format Rupiah
+        function formatRupiah(angka) {
+            return 'Rp ' + angka.toLocaleString('id-ID');
+        }
+
+        // Helper SVG Mini Diamond untuk Kartu Produk
+        function getMiniDiamondSVG(size = "w-9 h-9") {
+            return `
+                <svg class="${size} mx-auto drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]" viewBox="0 0 64 64" fill="none">
+                    <polygon points="18,10 46,10 58,24 32,56 6,24" fill="#00B4D8" stroke="#FFD700" stroke-width="2"/>
+                    <polygon points="18,10 46,10 40,24 24,24" fill="#CAF0F8"/>
+                    <polygon points="6,24 24,24 32,56" fill="#0077B6"/>
+                    <polygon points="58,24 40,24 32,56" fill="#7209B7"/>
+                    <polygon points="24,24 40,24 32,56" fill="#00F0FF"/>
+                </svg>
+            `;
+        }
+
+        /**
+         * =====================================================================
+         * RENDER UI COMPONENTS
+         * =====================================================================
+         */
+        function renderDiamondGrid(items = DIAMOND_CATALOG) {
+            const grid = document.getElementById('diamondGrid');
+            const emptyMsg = document.getElementById('noDiamondFound');
+            grid.innerHTML = '';
+
+            if (items.length === 0) {
+                emptyMsg.classList.remove('hidden');
+                return;
+            }
+            emptyMsg.classList.add('hidden');
+
+            items.forEach(item => {
+                const isSelected = state.selectedDiamond && state.selectedDiamond.id === item.id;
+                const card = document.createElement('div');
+                card.className = `diamond-card glass-card rounded-xl p-3.5 sm:p-4 cursor-pointer relative flex flex-col justify-between text-center ${isSelected ? 'selected' : ''}`;
+                card.onclick = () => selectDiamond(item.id);
+
+                card.innerHTML = `
+                    ${item.badge ? `<span class="absolute -top-2.5 right-2.5 bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-extrabold text-[10px] px-2 py-0.5 rounded-full shadow">${item.badge}</span>` : ''}
+                    <div class="my-1.5">
+                        ${getMiniDiamondSVG("w-10 h-10")}
+                    </div>
+                    <div>
+                        <h4 class="font-gaming font-bold text-sm sm:text-base text-white">${item.diamonds} Diamond</h4>
+                        ${item.bonus > 0 ? `<p class="text-[11px] text-cyan-300 font-medium">+ Bonus ${item.bonus} DM</p>` : `<p class="text-[11px] text-gray-500">Top Up Instan</p>`}
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-800/80">
+                        <p class="font-bold text-neonGold text-sm sm:text-base">${formatRupiah(item.price)}</p>
+                        <span class="mt-1.5 inline-block w-full py-1 rounded-lg text-[11px] font-semibold ${isSelected ? 'bg-neonBlue text-slate-950' : 'bg-slate-800/90 text-gray-300'}">
+                            ${isSelected ? 'Terpilih ✓' : 'Pilih'}
+                        </span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function renderPaymentGrid() {
+            const grid = document.getElementById('paymentGrid');
+            grid.innerHTML = '';
+
+            PAYMENT_METHODS.forEach(method => {
+                const isSelected = state.selectedPayment && state.selectedPayment.id === method.id;
+                const card = document.createElement('div');
+                card.className = `payment-card glass-card rounded-xl p-4 cursor-pointer flex items-center gap-3.5 ${isSelected ? 'selected' : ''}`;
+                card.onclick = () => selectPayment(method.id);
+
+                card.innerHTML = `
+                    <div class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center ${method.color} text-lg shrink-0">
+                        <i class="fa-solid ${method.icon}"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <h4 class="font-bold text-sm text-white truncate">${method.name}</h4>
+                        <p class="text-[11px] text-gray-400 truncate">${method.type}</p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function renderPriceListSection() {
+            const grid = document.getElementById('priceListGrid');
+            grid.innerHTML = '';
+
+            DIAMOND_CATALOG.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'glass-card rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden';
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-gaming font-bold text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-md">MLBB ID</span>
+                            ${item.badge ? `<span class="text-xs font-bold text-amber-300 bg-amber-500/15 px-2.5 py-1 rounded-md">${item.badge}</span>` : ''}
+                        </div>
+                        <div class="flex items-center gap-4 my-2">
+                            ${getMiniDiamondSVG("w-12 h-12 shrink-0")}
+                            <div>
+                                <h3 class="font-gaming font-extrabold text-lg text-white">${item.diamonds} Diamond</h3>
+                                <p class="text-xs text-gray-400">${item.bonus > 0 ? `Total ${item.diamonds + item.bonus} Diamond (Termasuk Bonus)` : 'Proses 1-5 Menit'}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between gap-2">
+                        <div>
+                            <span class="block text-[10px] text-gray-400 uppercase">Harga</span>
+                            <span class="font-gaming font-bold text-base text-neonGold">${formatRupiah(item.price)}</span>
+                        </div>
+                        <button onclick="quickSelectFromPriceList('${item.id}')" class="btn-neon px-4 py-2.5 rounded-xl font-gaming font-bold text-xs text-white">
+                            BELI
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        /**
+         * =====================================================================
+         * INTERAKSI & LOGIKA PEMILIHAN
+         * =====================================================================
+         */
+        function selectDiamond(id) {
+            state.selectedDiamond = DIAMOND_CATALOG.find(d => d.id === id);
+            filterDiamonds(); // Re-render preserving search filter
+            updateOrderSummary();
+        }
+
+        function quickSelectFromPriceList(id) {
+            selectDiamond(id);
+            const topupSection = document.getElementById('topup');
+            topupSection.scrollIntoView({ behavior: 'smooth' });
+            showToast(`Paket ${state.selectedDiamond.diamonds} Diamond dipilih!`, 'info');
+        }
+
+        function selectPayment(id) {
+            state.selectedPayment = PAYMENT_METHODS.find(p => p.id === id);
+            renderPaymentGrid();
+            updateOrderSummary();
+        }
+
+        function filterDiamonds() {
+            const keyword = document.getElementById('diamondSearchInput').value.toLowerCase().trim();
+            if (!keyword) {
+                renderDiamondGrid(DIAMOND_CATALOG);
+                return;
+            }
+            const filtered = DIAMOND_CATALOG.filter(item =>
+                item.diamonds.toString().includes(keyword) ||
+                `${item.diamonds} diamond`.includes(keyword)
+            );
+            renderDiamondGrid(filtered);
+        }
+
+        function handleAccountInput() {
+            const userId = document.getElementById('userIdInput').value.replace(/\D/g, '');
+            const zoneId = document.getElementById('zoneIdInput').value.replace(/\D/g, '');
+            
+            document.getElementById('userIdInput').value = userId;
+            document.getElementById('zoneIdInput').value = zoneId;
+
+            validateAccountFields(false);
+            updateOrderSummary();
+        }
+
+        function validateAccountFields(showToastOnError = true) {
+            const userId = document.getElementById('userIdInput').value.trim();
+            const zoneId = document.getElementById('zoneIdInput').value.trim();
+            const userErr = document.getElementById('userIdError');
+            const zoneErr = document.getElementById('zoneIdError');
+
+            let valid = true;
+
+            if (userId.length > 0 && (userId.length < 6 || userId.length > 12)) {
+                userErr.classList.remove('hidden');
+                valid = false;
+            } else {
+                userErr.classList.add('hidden');
+            }
+
+            if (zoneId.length > 0 && (zoneId.length < 4 || zoneId.length > 5)) {
+                zoneErr.classList.remove('hidden');
+                valid = false;
+            } else {
+                zoneErr.classList.add('hidden');
+            }
+
+            if (showToastOnError) {
+                if (!userId || userId.length < 6 || userId.length > 12) {
+                    userErr.classList.remove('hidden');
+                    showToast('Masukkan User ID MLBB yang valid (6-12 digit angka).', 'error');
+                    document.getElementById('userIdInput').focus();
+                    return false;
+                }
+                if (!zoneId || zoneId.length < 4 || zoneId.length > 5) {
+                    zoneErr.classList.remove('hidden');
+                    showToast('Masukkan Zone ID / Server yang valid (4-5 digit angka).', 'error');
+                    document.getElementById('zoneIdInput').focus();
+                    return false;
+                }
+            }
+
+            return valid;
+        }
+
+        function updateOrderSummary() {
+            const userId = document.getElementById('userIdInput').value.trim();
+            const zoneId = document.getElementById('zoneIdInput').value.trim();
+            const buyerWa = document.getElementById('buyerWaInput').value.trim();
+
+            const summaryAccount = document.getElementById('summaryAccount');
+            const summaryItem = document.getElementById('summaryItem');
+            const summaryPayment = document.getElementById('summaryPayment');
+            const summaryWa = document.getElementById('summaryWa');
+            const summaryTotal = document.getElementById('summaryTotal');
+
+            if (userId && zoneId) {
+                summaryAccount.textContent = `${userId} (${zoneId})`;
+            } else if (userId) {
+                summaryAccount.textContent = `${userId} (Server?)`;
+            } else {
+                summaryAccount.textContent = 'Belum diisi';
+            }
+
+            if (state.selectedDiamond) {
+                summaryItem.textContent = `${state.selectedDiamond.diamonds} Diamond`;
+                summaryTotal.textContent = formatRupiah(state.selectedDiamond.price);
+            } else {
+                summaryItem.textContent = 'Belum dipilih';
+                summaryTotal.textContent = 'Rp 0';
+            }
+
+            summaryPayment.textContent = state.selectedPayment ? state.selectedPayment.name : 'Belum dipilih';
+            summaryWa.textContent = buyerWa ? buyerWa : '-';
+        }
+
+        /**
+         * =====================================================================
+         * FITUR KERANJANG BELANJA
+         * =====================================================================
+         */
+        function addSelectedToCart() {
+            if (!state.selectedDiamond) {
+                showToast('Pilih nominal diamond terlebih dahulu!', 'error');
+                return;
+            }
+            const userId = document.getElementById('userIdInput').value.trim();
+            const zoneId = document.getElementById('zoneIdInput').value.trim();
+
+            if (!validateAccountFields(true)) return;
+
+            const cartItem = {
+                cartId: Date.now(),
+                userId,
+                zoneId,
+                diamondObj: state.selectedDiamond
+            };
+
+            state.cart.push(cartItem);
+            renderCart();
+            showToast(`${state.selectedDiamond.diamonds} Diamond ditambahkan ke keranjang!`, 'success');
+        }
+
+        function removeFromCart(cartId) {
+            state.cart = state.cart.filter(item => item.cartId !== cartId);
+            renderCart();
+            showToast('Item dihapus dari keranjang.', 'info');
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cartItemsContainer');
+            const badge = document.getElementById('cartBadge');
+            const totalDisplay = document.getElementById('cartTotalDisplay');
+
+            badge.textContent = state.cart.length;
+
+            if (state.cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 text-gray-500">
+                        <i class="fa-solid fa-cart-arrow-down text-4xl mb-3 text-gray-700"></i>
+                        <p class="text-sm">Keranjang belanja masih kosong.</p>
+                        <p class="text-xs mt-1">Pilih nominal diamond lalu klik "Tambah ke Keranjang".</p>
+                    </div>
+                `;
+                totalDisplay.textContent = 'Rp 0';
+                return;
+            }
+
+            let total = 0;
+            container.innerHTML = '';
+
+            state.cart.forEach(item => {
+                total += item.diamondObj.price;
+                const el = document.createElement('div');
+                el.className = 'p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-3';
+                el.innerHTML = `
+                    <div>
+                        <h4 class="font-gaming font-bold text-sm text-white">${item.diamondObj.diamonds} Diamond MLBB</h4>
+                        <p class="text-xs text-gray-400">ID: ${item.userId} (${item.zoneId})</p>
+                        <p class="text-xs font-bold text-neonGold mt-1">${formatRupiah(item.diamondObj.price)}</p>
+                    </div>
+                    <button onclick="removeFromCart(${item.cartId})" class="p-2 rounded-lg bg-red-500/10 hover:bg-red-500/20 text-red-400 transition" title="Hapus Item">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                `;
+                container.appendChild(el);
+            });
+
+            totalDisplay.textContent = formatRupiah(total);
+        }
+
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cartDrawer');
+            const overlay = document.getElementById('cartDrawerOverlay');
+            const isOpen = !drawer.classList.contains('translate-x-full');
+
+            if (isOpen) {
+                drawer.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+            } else {
+                drawer.classList.remove('translate-x-full');
+                overlay.classList.remove('hidden');
+            }
+        }
+
+        function checkoutFromCart() {
+            if (state.cart.length === 0) {
+                showToast('Keranjang belanja Anda masih kosong!', 'error');
+                return;
+            }
+            if (!state.selectedPayment) {
+                toggleCartDrawer();
+                showToast('Silakan pilih Metode Pembayaran pada Langkah 3 terlebih dahulu!', 'error');
+                document.getElementById('paymentGrid').scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+            const buyerWa = document.getElementById('buyerWaInput').value.trim();
+            if (!buyerWa || buyerWa.length < 9) {
+                toggleCartDrawer();
+                showToast('Masukkan nomor WhatsApp pembeli pada Langkah 4!', 'error');
+                document.getElementById('buyerWaInput').focus();
+                return;
+            }
+
+            const totalHarga = state.cart.reduce((sum, item) => sum + item.diamondObj.price, 0);
+            const itemDescriptions = state.cart.map(c => `${c.diamondObj.diamonds} DM [ID: ${c.userId}(${c.zoneId})]`).join(', ');
+            const invoiceCode = 'PRX-' + Math.floor(10000 + Math.random() * 90000);
+
+            state.pendingOrder = {
+                invoice: invoiceCode,
+                isCart: true,
+                userIdDisplay: 'Multi Akun (Keranjang)',
+                itemDisplay: itemDescriptions,
+                payment: state.selectedPayment.name,
+                buyerWa: buyerWa,
+                total: totalHarga,
+                timestamp: new Date().toLocaleString('id-ID')
+            };
+
+            toggleCartDrawer();
+            openConfirmModal(state.pendingOrder);
+        }
+
+        /**
+         * =====================================================================
+         * SISTEM CHECKOUT & KONFIRMASI WHATSAPP
+         * =====================================================================
+         */
+        function initiateCheckout() {
+            // 1. Validasi User ID & Zone ID
+            if (!validateAccountFields(true)) return;
+
+            // 2. Validasi Nominal Diamond
+            if (!state.selectedDiamond) {
+                showToast('Silakan pilih nominal diamond terlebih dahulu!', 'error');
+                document.getElementById('diamondGrid').scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+
+            // 3. Validasi Metode Pembayaran
+            if (!state.selectedPayment) {
+                showToast('Silakan pilih metode pembayaran!', 'error');
+                document.getElementById('paymentGrid').scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+
+            // 4. Validasi WhatsApp Pembeli
+            const buyerWa = document.getElementById('buyerWaInput').value.trim();
+            if (!buyerWa || buyerWa.length < 9) {
+                showToast('Masukkan nomor WhatsApp Anda yang aktif!', 'error');
+                document.getElementById('buyerWaInput').focus();
+                return;
+            }
+
+            const userId = document.getElementById('userIdInput').value.trim();
+            const zoneId = document.getElementById('zoneIdInput').value.trim();
+            const invoiceCode = 'PRX-' + Math.floor(10000 + Math.random() * 90000);
+
+            state.pendingOrder = {
+                invoice: invoiceCode,
+                isCart: false,
+                userId: userId,
+                zoneId: zoneId,
+                userIdDisplay: `${userId} (${zoneId})`,
+                itemDisplay: `${state.selectedDiamond.diamonds} Diamond MLBB`,
+                payment: state.selectedPayment.name,
+                buyerWa: buyerWa,
+                total: state.selectedDiamond.price,
+                timestamp: new Date().toLocaleString('id-ID')
+            };
+
+            openConfirmModal(state.pendingOrder);
+        }
+
+        function openConfirmModal(order) {
+            document.getElementById('modalInvoice').textContent = order.invoice;
+            document.getElementById('modalUserId').textContent = order.userIdDisplay;
+            document.getElementById('modalDiamond').textContent = order.itemDisplay;
+            document.getElementById('modalPayment').textContent = order.payment;
+            document.getElementById('modalBuyerWa').textContent = order.buyerWa;
+            document.getElementById('modalTotal').textContent = formatRupiah(order.total);
+
+            const modal = document.getElementById('confirmModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeConfirmModal() {
+            const modal = document.getElementById('confirmModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function buildWhatsAppUrl(order) {
+            const message = 
+`Halo Admin *${STORE_NAME}*! Saya ingin melakukan pemesanan Top Up Diamond Mobile Legends:
+
+*DETAIL PESANAN*
+• Kode Invoice : *${order.invoice}*
+• User ID (Zone) : *${order.userIdDisplay}*
+• Nominal Diamond : *${order.itemDisplay}*
+• Metode Bayar : *${order.payment}*
+• Total Pembayaran : *${formatRupiah(order.total)}*
+• No. WA Pembeli : ${order.buyerWa}
+
+Mohon informasi tujuan pembayaran untuk segera saya selesaikan dan diverifikasi. Terima kasih!`;
+
+            return `https://wa.me/${ADMIN_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        }
+
+        function processFinalWhatsappCheckout() {
+            if (!state.pendingOrder) return;
+
+            closeConfirmModal();
+            const loader = document.getElementById('loadingOverlay');
+            loader.classList.remove('hidden');
+            loader.classList.add('flex');
+
+            // Simpan ke riwayat lokal agar bisa dicek di fitur Cek Pesanan
+            state.orderHistory.unshift(state.pendingOrder);
+            localStorage.setItem('parexx_orders', JSON.stringify(state.orderHistory));
+
+            if (state.pendingOrder.isCart) {
+                state.cart = [];
+                renderCart();
+            }
+
+            const waUrl = buildWhatsAppUrl(state.pendingOrder);
+
+            setTimeout(() => {
+                loader.classList.add('hidden');
+                loader.classList.remove('flex');
+
+                // Tampilkan modal pesanan dibuat
+                document.getElementById('createdInvoiceBadge').textContent = state.pendingOrder.invoice;
+                document.getElementById('reopenWaLink').href = waUrl;
+
+                const successModal = document.getElementById('successModal');
+                successModal.classList.remove('hidden');
+                successModal.classList.add('flex');
+
+                // Buka tab WhatsApp
+                window.open(waUrl, '_blank');
+            }, 1100);
+        }
+
+        function closeSuccessModal() {
+            const modal = document.getElementById('successModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function contactAdminDirect() {
+            const text = `Halo Admin *${STORE_NAME}*, saya ingin bertanya seputar Top Up Diamond Mobile Legends.`;
+            window.open(`https://wa.me/${ADMIN_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        /**
+         * =====================================================================
+         * FITUR CEK PESANAN (INVOICE LOOKUP)
+         * =====================================================================
+         */
+        function checkInvoiceOrder() {
+            const input = document.getElementById('invoiceSearchInput').value.trim().toUpperCase();
+            const resultBox = document.getElementById('invoiceResultBox');
+
+            if (!input) {
+                showToast('Masukkan kode invoice terlebih dahulu!', 'error');
+                return;
+            }
+
+            const found = state.orderHistory.find(o => o.invoice.toUpperCase() === input);
+            resultBox.classList.remove('hidden');
+
+            if (found) {
+                const waUrl = buildWhatsAppUrl(found);
+                resultBox.innerHTML = `
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
+                        <div>
+                            <span class="text-xs text-gray-400">Kode Invoice</span>
+                            <h4 class="font-mono font-bold text-lg text-neonBlue">${found.invoice}</h4>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30 w-fit">
+                            <i class="fa-solid fa-clock"></i> Menunggu Verifikasi Pembayaran
+                        </span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 py-3 text-sm">
+                        <div><span class="text-gray-400 block text-xs">Akun Tujuan</span><strong class="text-white">${found.userIdDisplay}</strong></div>
+                        <div><span class="text-gray-400 block text-xs">Item</span><strong class="text-cyan-300">${found.itemDisplay}</strong></div>
+                        <div><span class="text-gray-400 block text-xs">Metode Bayar</span><strong class="text-white">${found.payment}</strong></div>
+                        <div><span class="text-gray-400 block text-xs">Total</span><strong class="text-neonGold">${formatRupiah(found.total)}</strong></div>
+                    </div>
+                    <div class="pt-2">
+                        <a href="${waUrl}" target="_blank" class="btn-neon inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white">
+                            <i class="fa-brands fa-whatsapp"></i> Konfirmasi Ulang ke Admin
+                        </a>
+                    </div>
+                `;
+            } else {
+                resultBox.innerHTML = `
+                    <div class="text-center py-4">
+                        <i class="fa-solid fa-circle-xmark text-red-400 text-2xl mb-2"></i>
+                        <p class="text-sm text-white font-semibold">Invoice "${input}" tidak ditemukan di perangkat ini.</p>
+                        <p class="text-xs text-gray-400 mt-1">Jika Anda sudah melakukan pembayaran, silakan langsung hubungi WhatsApp Admin dengan menyertakan bukti transfer.</p>
+                    </div>
+                `;
+            }
+        }
+
+        /**
+         * =====================================================================
+         * UI UTILITIES (TOAST, FAQ, MOBILE MENU, MODALS)
+         * =====================================================================
+         */
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            
+            const styles = {
+                success: 'border-emerald-400/50 bg-slate-900/95 text-emerald-300',
+                error:   'border-red-400/50 bg-slate-900/95 text-red-300',
+                info:    'border-cyan-400/50 bg-slate-900/95 text-cyan-300'
+            };
+            const icons = {
+                success: 'fa-circle-check',
+                error:   'fa-circle-exclamation',
+                info:    'fa-bolt'
+            };
+
+            toast.className = `pointer-events-auto p-3.5 rounded-xl border ${styles[type]} shadow-xl backdrop-blur-md flex items-center gap-3 text-xs font-semibold transform transition-all duration-300 translate-x-full opacity-0`;
+            toast.innerHTML = `
+                <i class="fa-solid ${icons[type]} text-base"></i>
+                <span>${message}</span>
+            `;
+
+            container.appendChild(toast);
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-x-full', 'opacity-0');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('translate-x-full', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        function openIdGuideModal() {
+            const m = document.getElementById('idGuideModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeIdGuideModal() {
+            const m = document.getElementById('idGuideModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        /**
+         * =====================================================================
+         * PARTICLE CANVAS BACKGROUND & SCROLL REVEAL
+         * =====================================================================
+         */
+        function initParticles() {
+            const canvas = document.getElementById('particleCanvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            const colors = ['#00F0FF', '#9D4EDD', '#FFD700'];
+            const count = window.innerWidth < 640 ? 28 : 55;
+
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    radius: Math.random() * 2.2 + 0.6,
+                    vx: (Math.random() - 0.5) * 0.45,
+                    vy: (Math.random() - 0.5) * 0.45,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    alpha: Math.random() * 0.6 + 0.2
+                });
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+
+                    if (p.x < 0) p.x = canvas.width;
+                    if (p.x > canvas.width) p.x = 0;
+                    if (p.y < 0) p.y = canvas.height;
+                    if (p.y > canvas.height) p.y = 0;
+
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.globalAlpha = p.alpha;
+                    ctx.shadowBlur = 10;
+                    ctx.shadowColor = p.color;
+                    ctx.fill();
+                });
+                ctx.globalAlpha = 1;
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        function initScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            reveals.forEach(el => observer.observe(el));
+        }
+
+        /**
+         * =====================================================================
+         * INITIALIZATION ON PAGE LOAD
+         * =====================================================================
+         */
+        window.addEventListener('DOMContentLoaded', () => {
+            renderDiamondGrid();
+            renderPaymentGrid();
+            renderPriceListSection();
+            renderCart();
+            initParticles();
+            initScrollReveal();
+
+            // Format tampilan nomor admin di footer
+            const formattedPhone = '+' + ADMIN_WHATSAPP_NUMBER.replace(/^(\d{2})(\d{3})(\d{4})(\d+)/, '$1 $2-$3-$4');
+            document.getElementById('footerAdminPhone').textContent = formattedPhone;
+        });
+    </script>
+</body>
+</html>
